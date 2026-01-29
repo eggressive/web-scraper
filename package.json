@@ -1,0 +1,33 @@
+{
+  "name": "web-scraper",
+  "version": "1.0.0",
+  "description": "Universal web scraper with Puppeteer - handles JavaScript-heavy sites and consent walls",
+  "main": "scrape.mjs",
+  "type": "module",
+  "scripts": {
+    "scrape": "node scrape.mjs",
+    "test": "node scrape.mjs https://example.com"
+  },
+  "bin": {
+    "scrape": "./scrape.mjs"
+  },
+  "keywords": [
+    "web-scraper",
+    "puppeteer",
+    "headless-browser",
+    "news-scraper",
+    "consent-bypass"
+  ],
+  "author": "eggressive",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/eggressive/web-scraper.git"
+  },
+  "dependencies": {
+    "puppeteer": "^24.0.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
